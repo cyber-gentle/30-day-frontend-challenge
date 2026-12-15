@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Day 6: Forms</title>
+</head>
+<body>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student details</legend>
+
+      <label for="fullname">Full name</label><br>
+      <input type="text" id="fullname" name="fullname" required><br><br>
+
+      <label for="email">Email</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="password">Password</label><br>
+      <input type="password" id="password" name="password"><br><br>
+
+      <label for="dob">Date of birth</label><br>
+      <input type="date" id="dob" name="dob"><br><br>
+
+      <fieldset>
+        <legend>Gender</legend>
+        <input type="radio" id="gender-female" name="gender" value="female">
+        <label for="gender-female">Female</label><br>
+
+        <input type="radio" id="gender-male" name="gender" value="male">
+        <label for="gender-male">Male</label><br>
+
+        <input type="radio" id="gender-other" name="gender" value="other">
+        <label for="gender-other">Other</label>
+      </fieldset><br>
+
+      <label for="course">Course</label><br>
+      <select id="course" name="course">
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+      </select><br><br>
+
+      <fieldset>
+        <legend>Interests</legend>
+        <input type="checkbox" id="interest-design" name="interests" value="design">
+        <label for="interest-design">Web design</label><br>
+
+        <input type="checkbox" id="interest-accessibility" name="interests" value="accessibility">
+        <label for="interest-accessibility">Accessibility</label><br>
+
+        <input type="checkbox" id="interest-apps" name="interests" value="apps">
+        <label for="interest-apps">Web apps</label>
+      </fieldset><br>
+
+      <label for="message">Message</label><br>
+      <textarea id="message" name="message"></textarea>
+    </fieldset><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
